@@ -1,0 +1,59 @@
+1. Mobizt’s FirebaseClient / Firebase-ESP-Client (Recommended)
+This is the modern, actively maintained library, offering robust support for various Firebase and Google Cloud services, including Realtime Database, Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, and more—via both synchronous and asynchronous interfaces.
+GitHub
++2
+GitHub
++2
+
+GitHub Repo Name: mobizt/Firebase-ESP-Client
+
+Status: The predecessor (Firebase-ESP8266) is marked as deprecated; new development uses this client library instead.
+GitHub
++1
+
+Latest Release: Version v2.1.7, released on August 9, 2025.
+GitHub
++1
+
+Installation: Available through the Arduino Library Manager (search for “FirebaseClient”) or via PlatformIO and manual download.
+GitHub
+Arduino Docs
+
+This is your go-to library if you want comprehensive functionality with continued support.
+
+2. atiquz’s FirebaseESP8266 Library
+A simpler, lightweight alternative tailored specifically for ESP8266 devices. Focuses on the Realtime Database with straightforward methods to set, get, push, and delete data, plus JSON handling.
+GitHub
++1
+
+GitHub Repo Name: atiquz/FirebaseESP8266
+
+Status: Lightweight and easy to use, but with much less functionality and likely lower maintenance/community support compared to Mobizt’s library.
+
+At a Glance
+Library	Key Features	Recommended Use Case
+mobizt/Firebase-ESP-Client	Full suite support (RTDB, Firestore, Storage, Messaging, etc.), async/sync	Best for comprehensive modern IoT projects
+atiquz/FirebaseESP8266	Lightweight, focused on RTDB with simple API	Ideal for minimal ESP8266 + Firebase usage
+
+Recommended Setup for GitHub Repo
+If you're preparing a GitHub repo and want to include Firebase functionality in your ESP8266 project, here's how you can include Mobizt’s library:
+
+Add it as a submodule:
+
+bash
+Copy
+Edit
+git submodule add https://github.com/mobizt/Firebase-ESP-Client.git libs/FirebaseClient
+Or install via Arduino Library Manager:
+
+Open Arduino IDE → Sketch → Include Library → Manage Libraries…
+
+Search for "FirebaseClient" and install the latest version.
+Arduino Docs
+
+Example Code:
+
+cpp
+Copy
+Edit
+#include <FirebaseClient.h>  // or <FirebaseESP8266.h> for legacy demo
